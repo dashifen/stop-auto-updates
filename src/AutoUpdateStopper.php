@@ -1,6 +1,6 @@
 <?php
 
-namespace Dashifen\WordPress\Plugins\MustUse\StopAutoUpdates;
+namespace Dashifen\WP\Plugins\MU\StopAutoUpdates;
 
 use Dashifen\WPHandler\Handlers\Plugins\AbstractMustUsePluginHandler;
 
