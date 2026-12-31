@@ -9,6 +9,17 @@
 
 namespace Dashifen\WP\Plugins\MU;
 
+use Dashifen\WP\Framework\Handlers\HandlerException;
 use Dashifen\WP\Plugins\MU\StopAutoUpdates\AutoUpdateStopper;
 
-new AutoUpdateStopper()->initialize();
+use function Dashifen\WP\Framework\getPluginFilename;
+
+(function() {
+  try {
+    new AutoUpdateStopper(getPluginFilename())->initialize();
+  } catch (HandlerException $e) {
+    AutoUpdateStopper::catcher($e);
+  }
+})();
+
+

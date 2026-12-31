@@ -269,12 +269,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/dashifen/wp-handler.git",
-                "reference": "95e5c89c7c5a0423d22fe22c082f48baecb00569"
+                "reference": "b15c5c7addd1d5291c243abde436c1f3ea6b10c4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/dashifen/wp-handler/zipball/95e5c89c7c5a0423d22fe22c082f48baecb00569",
-                "reference": "95e5c89c7c5a0423d22fe22c082f48baecb00569",
+                "url": "https://api.github.com/repos/dashifen/wp-handler/zipball/b15c5c7addd1d5291c243abde436c1f3ea6b10c4",
+                "reference": "b15c5c7addd1d5291c243abde436c1f3ea6b10c4",
                 "shasum": ""
             },
             "require": {
@@ -288,7 +288,7 @@
             "type": "project",
             "autoload": {
                 "files": [
-                    "src/framework-functions.php"
+                    "src/functions.php"
                 ],
                 "psr-4": {
                     "Dashifen\\WP\\Framework\\": "src"
@@ -310,8 +310,8 @@
                 "issues": "https://github.com/dashifen/wp-handler/issues",
                 "source": "https://github.com/dashifen/wp-handler/tree/remove-repositories"
             },
-            "time": "2026-12-30T13:28:33+00:00",
-            "published-time": "2026-12-30T13:28:40+00:00"
+            "time": "2026-12-31T19:14:49+00:00",
+            "published-time": "2026-12-31T19:14:56+00:00"
         }
     ],
     "packages-dev": [],
