@@ -2,7 +2,7 @@
 
 namespace Dashifen\WP\Plugins\MU\StopAutoUpdates;
 
-use Dashifen\WPHandler\Handlers\Plugins\AbstractMustUsePluginHandler;
+use Dashifen\WP\Framework\Handlers\Plugins\AbstractMustUsePluginHandler;
 
 class AutoUpdateStopper extends AbstractMustUsePluginHandler
 {
@@ -12,11 +12,9 @@ class AutoUpdateStopper extends AbstractMustUsePluginHandler
    *
    * @return void
    */
-  public function initialize(): void
+  protected function initialization(): void
   {
-    if (!$this->isInitialized()) {
-      add_filter('auto_update_plugin', '__return_false');
-      add_filter('auto_update_theme', '__return_false');
-    }
+    add_filter('auto_update_plugin', '__return_false');
+    add_filter('auto_update_theme', '__return_false');
   }
 }

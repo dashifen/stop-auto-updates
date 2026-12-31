@@ -4,7 +4,7 @@
  * Description: A must-use plugin that prevents auto updates.
  * Author URI: mailto:dashifen@dashifen.com
  * Author: David Dashifen Kees
- * Version: 2.0.1
+ * Version: 3.0.0
  */
 
 namespace Dashifen\WP\Plugins\MU;
