@@ -16,7 +16,7 @@ use function Dashifen\WP\Framework\getPluginFilename;
 
 (function() {
   try {
-    new AutoUpdateStopper(getPluginFilename())->initialize();
+    new AutoUpdateStopper(getPluginFilename(__FILE__))->initialize();
   } catch (HandlerException $e) {
     AutoUpdateStopper::catcher($e);
   }

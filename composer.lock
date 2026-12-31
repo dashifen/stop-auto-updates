@@ -269,12 +269,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/dashifen/wp-handler.git",
-                "reference": "b15c5c7addd1d5291c243abde436c1f3ea6b10c4"
+                "reference": "581bea36d16b1f6ffc5e37175a64162d9addc844"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/dashifen/wp-handler/zipball/b15c5c7addd1d5291c243abde436c1f3ea6b10c4",
-                "reference": "b15c5c7addd1d5291c243abde436c1f3ea6b10c4",
+                "url": "https://api.github.com/repos/dashifen/wp-handler/zipball/581bea36d16b1f6ffc5e37175a64162d9addc844",
+                "reference": "581bea36d16b1f6ffc5e37175a64162d9addc844",
                 "shasum": ""
             },
             "require": {
@@ -310,8 +310,8 @@
                 "issues": "https://github.com/dashifen/wp-handler/issues",
                 "source": "https://github.com/dashifen/wp-handler/tree/remove-repositories"
             },
-            "time": "2026-12-31T19:14:49+00:00",
-            "published-time": "2026-12-31T19:14:56+00:00"
+            "time": "2026-12-31T19:48:17+00:00",
+            "published-time": "2026-12-31T19:48:24+00:00"
         }
     ],
     "packages-dev": [],
